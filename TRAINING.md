@@ -79,9 +79,9 @@ Context: chronic desk-related lower back pain. Consistently triggered by prolong
 | 07.11 | Winterlaufserie I (~9.0 km, Western Woods) — ✅ done, 39:15 | C |
 | 14.11 | Winterlaufserie II (9.9 km) — ✅ done, 41:23 | C |
 | 05.12 | Winterlaufserie III — ✅ done, 39:49 | B |
-| 20.12 | Winterlaufserie IV (10 km) | B |
+| 20.12 | Winterlaufserie IV (~10 km, same course as 2025: Strava 9.25 km / 39:25 / 186 m) | B |
 | 28.12 | **VO₂max + lactate lab test**, 16:30 (moved from 15.12 → 22.12 → 28.12) | A (test) |
-| 31.12 | Silvesterlauf | B |
+| 31.12 | ~~Silvesterlauf~~ — not racing this year (own run or metcon instead) | — |
 
 ---
 
@@ -117,7 +117,7 @@ Context: chronic desk-related lower back pain. Consistently triggered by prolong
 | Nov 30 – Dec 5 | Race week: heavy legs at the latest Mon (5 days before), no threshold run, Fri rest/shakeout, **Winterlaufserie III (Sat)**. |
 | Dec 6–13 | ✅ Long run 20 km (Dec 8), threshold 3 × 10 (Dec 10), upper body, deadlift + metcon (Dec 13). |
 | Dec 14–20 | ✅ Progressive 3 × 5 km (Dec 15). Light squats (re-entry) Wed, easy long run Thu, moderate upper body Sat, **Winterlaufserie IV (10 km) Sun Dec 20**. |
-| Dec 21–28 | Easy running, moderate volume + 2–3 h easy bike. No heavy legs/metcons Dec 26–28. **Lab test Mon Dec 28, 16:30.** Silvesterlauf Dec 31 three days later. |
+| Dec 21–28 | Easy running, moderate volume + 2–3 h easy bike. No heavy legs/metcons Dec 26–28. **Lab test Mon Dec 28, 16:30.** No Silvesterlauf race this year. |
 
 Rules for the block:
 - No heavy/high-volume squats within 4 days of a race or 2–3 days before a long run (quad fatigue → cramp tendency, see athlete-data).
