@@ -79,7 +79,8 @@ Context: chronic desk-related lower back pain. Consistently triggered by prolong
 | 07.11 | Winterlaufserie I (~9.0 km, Western Woods) — ✅ done, 39:15 | C |
 | 14.11 | Winterlaufserie II (9.9 km) — ✅ done, 41:23 | C |
 | 05.12 | Winterlaufserie III — ✅ done, 39:49 | B |
-| 22.12 | **VO₂max + lactate lab test** (moved from 15.12) | A (test) |
+| 20.12 | Winterlaufserie IV (10 km) | B |
+| 28.12 | **VO₂max + lactate lab test**, 16:30 (moved from 15.12 → 22.12 → 28.12) | A (test) |
 | 31.12 | Silvesterlauf | B |
 
 ---
@@ -107,7 +108,7 @@ Context: chronic desk-related lower back pain. Consistently triggered by prolong
 
 **Progression into spring (~Mar 2027 onward):** shift toward running-specific VO₂ / race-pace work (e.g. 5 × 1000m, 6 × 800m, later 600m/400m reps at 1500m pace). The established 1500m weakness is sustaining pace over the race distance, so longer reps take priority over more short ones.
 
-**Current block: Nov 16 → Dec 22 (race III + lab test — test moved from Dec 15 to Dec 22)**
+**Current block: Nov 16 → Dec 28 (races III + IV, lab test — test moved to Dec 28)**
 
 | Week | Focus |
 |------|-------|
@@ -115,7 +116,8 @@ Context: chronic desk-related lower back pain. Consistently triggered by prolong
 | Nov 23–29 | Threshold run + long run (~20 km @ ~5:00/km, fueled, strap — clean decoupling re-test on fresh legs). Leg strength building back towards heavy triples if knee is quiet. |
 | Nov 30 – Dec 5 | Race week: heavy legs at the latest Mon (5 days before), no threshold run, Fri rest/shakeout, **Winterlaufserie III (Sat)**. |
 | Dec 6–13 | ✅ Long run 20 km (Dec 8), threshold 3 × 10 (Dec 10), upper body, deadlift + metcon (Dec 13). |
-| Dec 14–22 | Test moved to **Dec 22**: one more quality week. Threshold or steady session ~Dec 16–17, last quality by Dec 18–19, no heavy legs/metcons Dec 20–22, **lab test Dec 22**. |
+| Dec 14–20 | ✅ Progressive 3 × 5 km (Dec 15). Light squats (re-entry) Wed, easy long run Thu, moderate upper body Sat, **Winterlaufserie IV (10 km) Sun Dec 20**. |
+| Dec 21–28 | Easy running, moderate volume + 2–3 h easy bike. No heavy legs/metcons Dec 26–28. **Lab test Mon Dec 28, 16:30.** Silvesterlauf Dec 31 three days later. |
 
 Rules for the block:
 - No heavy/high-volume squats within 4 days of a race or 2–3 days before a long run (quad fatigue → cramp tendency, see athlete-data).
@@ -125,7 +127,7 @@ Rules for the block:
 **Open items:**
 - ~~Chest-strap HR verification~~ — strap repaired (new band + firmware), first clean data Nov 16. Still needed: valid strap HR on a hard session (threshold / race).
 - Fueled long-run re-test: done Nov 16 (5.4%, confounded by race fatigue + wind) — repeat on fresh legs (see block plan).
-- Lab test Dec 22 → replace the estimated zones (threshold ~4:05–4:10/km, HR mid-to-high 160s) with measured LT1/LT2 pace + HR.
+- Lab test Dec 28 → replace the estimated zones (threshold ~4:05–4:10/km, HR mid-to-high 160s) with measured LT1/LT2 pace + HR.
 
 ---
 
