@@ -24,7 +24,7 @@ TODO add more details.
   - Lauf I (~9.0 km, ~121 m elevation) - **39:15** (07.11.2026) — conservative start, heavy legs; vs 2025 on Strava: 40:52 → 39:20 (−1:32)
   - Lauf II (9.9 km, ~155 m elevation) - **41:23** (14.11.2026) — not a full sell-out, strong finish; vs 2025 on Strava: 44:10 → 41:27 (−2:43)
   - Lauf III (~9.6–9.7 km, ~126 m elevation) - **39:49** (official, net; Strava 39:54) (05.12.2026) — felt good, first valid race HR (avg 164, 166–168 from km 4); vs 2025 on Strava: 41:20 → 39:54 (−1:26, with ~120 m more GPS distance)
-  - Lauf IV (~10 km, ~186 m elevation) - **38:19 / 38:16** (gross / net, 20.12.2026) — **29th overall, 5th M40**; vs 2025: 39:25 (Strava) → ~−1:06
+  - Lauf IV (~10 km, ~186 m elevation) - **38:19 / 38:16** (gross / net, 20.12.2026) — **29th overall, 5th M40**; vs 2025 official 39:26 / 39:23 → **−1:07** (gross and net), 39th → 29th overall
 
 ### CrossFit / Functional Fitness
 
@@ -66,7 +66,7 @@ TODO add more details.
   - Lauf I (~9.0 km) - **40:52** (08.11.2025)
   - Lauf II (9.9 km) - **44:10** (15.11.2025)
   - Lauf III (~9.6 km) - **41:20** (06.12.2025)
-  - Lauf IV (~10 km, Strava 9.25 km) - **39:25** (21.12.2025)
+  - Lauf IV (~10 km, Strava 9.25 km) - **39:26 / 39:23** (gross / net, official, 21.12.2025) — 39th overall
 
 ---
 
