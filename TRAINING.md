@@ -66,6 +66,55 @@ Context: chronic desk-related lower back pain. Consistently triggered by prolong
 
 ---
 
+## Season Plan 2027 (from Jan 1, 2027)
+
+### Priorities
+
+| Rank | Goal | Means |
+|------|------|-------|
+| **A** | **1500m — Bayerische Masters-Meisterschaften, Plattling, May 29/30** (SB 4:47.64) | **sub-4:40** (~3:07/km), full peak |
+| **B** | **10 km — AOK Straßenlauf Augsburg, Mar 21** (2026: 41:08; PB 40:19) | **sub-40**, mini-peak |
+| **C** | Half marathon — SWA Straßenlauf Augsburg, Apr 18 (PB 1:34:27) | **sub-1:30** expected from the 10 km form — no separate peak |
+| — | CF Open (Feb 17 – Mar 9), CF qualification Nürnberg Throwdown (May 1–31, final ~Sept), 24h team road-bike race (Jul 10/11) | fit, not peaked; 24h race: "survive" — serious bike km after the 1500m |
+| constant | Squat, bench, press/HSPU, Olympic lifts | **at least current level** (hybrid — performance + injury prevention) |
+| constant | Prehab, warm-up, accessories | **priority in every session** |
+
+### Race Calendar 2027
+
+| Date | Event | Priority |
+|------|-------|----------|
+| 17.02 – 09.03 | CF Open | — (fit) |
+| 21.03 | 10 km — AOK Straßenlauf Augsburg | B |
+| 18.04 | Half marathon — SWA Straßenlauf Augsburg | C |
+| 01.05 – 31.05 | CF qualification — Nürnberg Throwdown (final ~Sept) | — (fit) |
+| **TBC, May 1–10** | **800m tune-up race** (training race — competition rhythm, speed) | tune-up |
+| **TBC, May 13–17** | **1500m tune-up race** (training race, ~2 weeks before the main race) | tune-up |
+| **29./30.05** | **Bayerische Masters-Meisterschaften, 1500m (Plattling)** | **A** |
+| 10./11.07 | 24h team road-bike race (5 riders, ~17 km lap) | — (survive) |
+
+Tune-up meets 2027 not published yet — search ladv.de (Bavaria/Swabia, May 2027: Bahneröffnung, Abendsportfest, Läufermeeting) once the calendar is out; prefer heats seeded by entry time.
+
+### Phases
+
+| Phase | Dates | Running | Strength / CF | Bike |
+|-------|-------|---------|---------------|------|
+| **1 Base + strength** | Jan 1 – Feb 14 | 45–55 km/week: 1 threshold, 1 long run 18–22 km, easy runs; **2× strides + 1× short hill sprints (8–10 × 10 s)** — speed and gradual achilles loading from January | 3×/week: heavy squats (rebuild to triples), bench 2× (heavy + volume), press/HSPU, power clean/snatch (technique + power), 1 metcon | optional 1× Z2 |
+| **2 CF Open + 10 km** | Feb 15 – Mar 21 | 40–50 km: **1× 10 km-pace session** (5 × 1 km @ 3:55, 3 × 2 km @ 4:00, 2 × 3 km), 1 threshold or long run ≤ 20 km, hills/strides continue; **taper from Mar 15** | Open workout 1×/week (Thu/Fri) replaces the metcon; strength heavy but low volume (3 × 3 squat/bench, cleans) | — |
+| **3 HM + 1500m start** | Mar 22 – Apr 18 | 45–55 km: threshold + long run up to 22–24 km with HM-pace blocks (e.g. 3 × 4 km @ 4:15); **new: 1× short reps 8–10 × 200m @ ~36–38 s, full recovery, flats only**; taper from Apr 12 | 2× maintenance | — |
+| **4 1500m specific** | Apr 19 – May 30 | Week 1 recovery. Then 35–45 km, **2× track**: (a) race-pace endurance — 5 × 1000m @ 3:15 → 6 × 800m @ 3:10 → 4–5 × 600m @ 3:05; (b) speed — 300/400m @ 70–72 s/400m, strides. **Spikes from late April, gradually** (strides → 200s). **800m tune-up (May 1–10)** replaces the speed session that week; **1500m tune-up (May 13–17)** with one track session that week; May 18–30 one or two key sessions, then taper | CF qualification workouts on non-track days, never within 2 days before a race; no extra metcons. Strength 2× heavy + short (3 × 3 squat, bench, cleans); no heavy legs in the last 10 days | — |
+| **5 24h race** | Jun 1 – Jul 10 | 2–3× easy (maintenance) | 2× strength maintenance + CF for fun | **3–4×/week:** long rides building 2 → 5 h outdoors, threshold intervals (3 × 12–15 min), 1–2 race simulations (repeated hard ~25–30 min laps with breaks, ideally partly at night); FTP test early June |
+| **6 Recovery** | from Jul 12 | — | CF final (~Sept) if qualified | — |
+
+### Principles 2027
+- **1500m weakness = sustaining pace** → longer race-pace reps (600–1000m) before more short reps.
+- **Achilles/calf = the bottleneck for the 1500m.** Speed enters early (hills, strides from January), not suddenly in May. Spikes and race-pace volume only increase if the next morning is calm. June 2026 flare came from an abrupt jump to fast 500m reps.
+- **Hybrid sequencing:** heavy legs ≥ 2 days before key runs and never the day before a long run; upper body any day. Olympic lifts as power variants while the knee is still normalising (no full squat cleans/snatches until squats are pain-free under load).
+- **Every session:** 10–15 min prehab/warm-up (calf/achilles, knee, hips, shoulders); calf strength work 2–3×/week (not within 48 h of key runs/races); knee isometrics as long as needed.
+- **Tests:** lab test Dec 28 (zones); mid-January squat + bench check; early March 5 km time trial/parkrun (10 km check); 800m + 1500m tune-up races in May; early June FTP on the bike.
+- Zones and paces get refined after the lab test (Dec 28).
+
+---
+
 ## Race Calendar 2026 (Running + CF)
 
 | Date | Event | Priority |
@@ -79,13 +128,13 @@ Context: chronic desk-related lower back pain. Consistently triggered by prolong
 | 07.11 | Winterlaufserie I (~9.0 km, Western Woods) — ✅ done, 39:15 | C |
 | 14.11 | Winterlaufserie II (9.9 km) — ✅ done, 41:23 | C |
 | 05.12 | Winterlaufserie III — ✅ done, 39:49 | B |
-| 20.12 | Winterlaufserie IV (~10 km, same course as 2025: Strava 9.25 km / 39:25 / 186 m) | B |
+| 20.12 | Winterlaufserie IV (~10 km) — ✅ done, 38:19 / 38:16 (29th, 5th M40; 2025: 39:26) | B |
 | 28.12 | **VO₂max + lactate lab test**, 16:30 (moved from 15.12 → 22.12 → 28.12) | A (test) |
 | 31.12 | ~~Silvesterlauf~~ — not racing this year (own run or metcon instead) | — |
 
 ---
 
-## Current Plan: Off-Season Base Phase (Oct 2026 → ~Feb 2027)
+## Off-Season Base Phase (Oct – Dec 2026) — superseded from Jan 1, 2027 by the Season Plan 2027 above
 
 **Goal:** build aerobic base and lower-leg durability for a faster 1500m in summer 2027, while CrossFit continues as a co-equal goal. 2026 reference: 1500m SB 4:47.64 (Jul 5), 800m 2:18.31.
 
@@ -125,8 +174,8 @@ Rules for the block:
 - Long runs: build regularity (every 1–2 weeks, 18–22 km), easier pace (~5:00/km), cadence slightly up (~165–170 spm), Cloudmonster Hyper for long runs.
 
 **Open items:**
-- ~~Chest-strap HR verification~~ — strap repaired (new band + firmware), first clean data Nov 16. Still needed: valid strap HR on a hard session (threshold / race).
-- Fueled long-run re-test: done Nov 16 (5.4%, confounded by race fatigue + wind) — repeat on fresh legs (see block plan).
+- ~~Chest-strap HR verification~~ — strap repaired (new band + firmware); valid strap HR on threshold sessions (Nov 20, Dec 10) and races (Dec 5, Dec 20) → threshold HR ~166–169.
+- ~~Fueled long-run re-test~~ — done Dec 8 on fresh legs: decoupling ~1.9% at ~4:50/km.
 - Lab test Dec 28 → replace the estimated zones (threshold ~4:05–4:10/km, HR mid-to-high 160s) with measured LT1/LT2 pace + HR.
 
 ---
