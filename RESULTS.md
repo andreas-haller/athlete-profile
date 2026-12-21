@@ -21,10 +21,11 @@ TODO add more details.
 - 10k - **41:18 / 41:08** (22.03.2026) — calf-limited, not fitness-limited
 - 800m - **2:18,31** (14.06.2026, tune-up) — all-out, 11 days post blood donation; splits 67.6 / 70.7
 - Winterlaufserie Augsburg 2026/27 (Western Woods, hilly cross/forest course)
-  - Lauf I (~9.0 km, ~121 m elevation) - **39:15** (07.11.2026) — conservative start, heavy legs; vs 2025 on Strava: 40:52 → 39:20 (−1:32)
-  - Lauf II (9.9 km, ~155 m elevation) - **41:23** (14.11.2026) — not a full sell-out, strong finish; vs 2025 on Strava: 44:10 → 41:27 (−2:43)
-  - Lauf III (~9.6–9.7 km, ~126 m elevation) - **39:49** (official, net; Strava 39:54) (05.12.2026) — felt good, first valid race HR (avg 164, 166–168 from km 4); vs 2025 on Strava: 41:20 → 39:54 (−1:26, with ~120 m more GPS distance)
-  - Lauf IV (~10 km, ~186 m elevation) - **38:19 / 38:16** (gross / net, 20.12.2026) — **29th overall, 5th M40**; vs 2025 official 39:26 / 39:23 → **−1:07** (gross and net), 39th → 29th overall
+  - Lauf I (9 km, ~121 m elevation) - **39:18 / 39:15** (gross / net, 07.11.2026), 61st — conservative start, heavy legs; vs 2025 official 41:02 / 40:59 → **−1:44**
+  - Lauf II (9.9 km, ~155 m elevation) - **41:23 / 41:23** (14.11.2026), 39th, 5th M40 — not a full sell-out, strong finish; vs 2025 official 44:10 / 44:06 → **−2:43**
+  - Lauf III (9.6 km, ~126 m elevation) - **39:54 / 39:49** (05.12.2026), 24th, 4th M40 — felt good, first valid race HR (avg 164, 166–168 from km 4); vs 2025 official 41:21 / 41:18 → **−1:29**
+  - Lauf IV (~10 km, ~186 m elevation) - **38:19 / 38:16** (gross / net, 20.12.2026) — **29th overall, 5th M40**; vs 2025 official 39:26 / 39:23 → **−1:07**, 39th → 29th overall
+  - **Series 2026 (provisional after 4 races): 22nd overall, 3rd M40** (89 points)
 
 ### CrossFit / Functional Fitness
 
@@ -62,11 +63,7 @@ TODO add more details.
 - 10k - **40:25 / 40:19min** (30.03.2025, Augsburg, 55. AOK Strassenlauf)
 - Halbmarathon (21,0975 km) - **1:34:39 / 1:34:27h** (13.04.2025, Augsburg, 39. SWA Strassenlauf)
 - 1500m - **4:51,59min** (06.07.2025, Wiesau, 2. Platz Bayerische Senioren)
-- Winterlaufserie Augsburg 2025/26 (Western Woods) — times from Strava, official times not recorded
-  - Lauf I (~9.0 km) - **40:52** (08.11.2025)
-  - Lauf II (9.9 km) - **44:10** (15.11.2025)
-  - Lauf III (~9.6 km) - **41:20** (06.12.2025)
-  - Lauf IV (~10 km, Strava 9.25 km) - **39:26 / 39:23** (gross / net, official, 21.12.2025) — 39th overall
+- Winterlaufserie Augsburg 2025 — see the full Winterlaufserie table below
 
 ---
 
@@ -195,3 +192,29 @@ TODO add more details.
 
 - 50 m - **8,74 s** (23.09.1995)
 - 1000 m - **4:05,42 min** (23.09.1995)
+
+---
+
+## Augsburger (AOK-)Winterlaufserie — all participations
+
+Source: TG Viktoria Augsburg results archive (tgva.de → TGVA-Läufe Ergebnisse, PDFs `tgvaYYw1–4` / `tgvaYYwg`). Times gross / net where given (net only from 2021). Place = overall men. Courses (Westliche Wälder): **L1 Südring** 8.8 km (–2014) / 9 km (2022–); **L2 Nord-/Südring** 9.9 km (2014: Südring 8.8 km; 2021: ~10 km); **L3 Viktoria-Cross** 8.6 km (–2017) / 9.9 km (2022) / 9.6 km (2025–); **L4 Weihnachtslauf** 9.3 km (2021: 3rd race of the season).
+
+| Season | L1 Südring | L2 Nord-/Südring | L3 Viktoria-Cross | L4 Weihnachtslauf | Series (overall / AG) |
+|--------|-----------|------------------|-------------------|-------------------|-----------------------|
+| 2010 (33.) | 31:35 (6th) | 34:07 (6th) | 31:23 (4th) | 34:38 (5th) | **4th** / 2nd M20 |
+| 2011 (34.) | 31:37 (7th) | 34:26 (4th) | 31:20 (6th) | 33:15 (5th) | **6th** / 2nd M30 |
+| 2012 (35.) | — | — | 32:19 (8th) | 34:35 (6th) | — |
+| 2014 (37.) | 31:58 (3rd) | 31:36 (4th, 8.8 km) | 34:22 (22nd) | 34:09 (7th) | **4th** / 2nd |
+| 2017 (40.) | — | 39:28 (33rd) | 34:59 (18th) | 37:10 (22nd) | 18th / 3rd |
+| 2021 (44.) | — | 39:48 / 39:41 (20th, ~10 km) | — | 38:23 / 38:21 (27th) | — |
+| 2022 (45.) | 37:33 / 37:23 (23rd) | 40:50 / 40:46 (23rd) | 41:14 / 41:11 (30th, 9.9 km) | — | 20th / 3rd M35 |
+| 2023 (46.) | 37:25 / 37:22 (37th) | 41:46 / 41:44 (40th) | — | 38:41 / 38:38 (32nd) | 34th / 6th M35 |
+| 2024 (47.) | 37:35 / 37:30 (45th) | 40:21 / 40:18 (34th) | — | 38:22 / 38:18 (29th) | 25th / 4th M35 |
+| 2025 (48.) | 41:02 / 40:59 (79th) | 44:10 / 44:06 (58th) | 41:21 / 41:18 (29th) | 39:26 / 39:23 (39th) | 34th / 7th M40 |
+| **2026 (49.)** | **39:18 / 39:15** (61st) | **41:23 / 41:23** (39th) | **39:54 / 39:49** (24th) | **38:19 / 38:16** (29th) | **22nd / 3rd M40** (provisional) |
+
+Notes:
+- Same-course comparison 2026 vs 2025: L1 −1:44, L2 −2:43, L3 −1:29, L4 −1:07.
+- Versus 2022–2024 on the same courses, 2026 is **level, not better**: L1 9 km 37:22–37:30 (2022–24) vs 39:15; L2 40:18–41:44 vs 41:23; L4 38:18–38:38 vs 38:16 (best L4 since 2017). 2025 was a weak season — the big 2026 gains are mostly a return to the 2022–24 level, with L4 marginally best since 2017.
+- 2010–2014 (age 25–29): consistently top-10 overall, ~3:35/km on 8.6–9.3 km courses.
+
