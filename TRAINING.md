@@ -75,7 +75,7 @@ Context: chronic desk-related lower back pain. Consistently triggered by prolong
 | **A** | **1500m — Bayerische Masters-Meisterschaften, Plattling, May 29/30** (SB 4:47.64) | **sub-4:40** (~3:07/km), full peak |
 | **B** | **10 km — AOK Straßenlauf Augsburg, Mar 21** (2026: 41:08; PB 40:19) | **sub-40**, mini-peak |
 | **C** | Half marathon — SWA Straßenlauf Augsburg, Apr 18 (PB 1:34:27) | **sub-1:30** expected from the 10 km form — no separate peak |
-| — | CF Open (Feb 17 – Mar 9), CF qualification Nürnberg Throwdown (May 1–31, final ~Sept), 24h team road-bike race (Jul 10/11) | fit, not peaked; 24h race: "survive" — serious bike km after the 1500m |
+| — | CF Open (Feb 17 – Mar 9), Bavarian Steel Games (May 8), CF qualification Nürnberg Throwdown (May 1–31, final ~Sept), 24h team road-bike race (Jul 10/11) | fit, not peaked; 24h race: "survive" — serious bike km after the 1500m |
 | constant | Squat, bench, press/HSPU, Olympic lifts | **at least current level** (hybrid — performance + injury prevention) |
 | constant | Prehab, warm-up, accessories | **priority in every session** |
 
@@ -87,8 +87,9 @@ Context: chronic desk-related lower back pain. Consistently triggered by prolong
 | 21.03 | 10 km — AOK Straßenlauf Augsburg | B |
 | 18.04 | Half marathon — SWA Straßenlauf Augsburg | C |
 | 01.05 – 31.05 | CF qualification — Nürnberg Throwdown (final ~Sept) | — (fit) |
-| **TBC, May 1–10** | **800m tune-up race** (training race — competition rhythm, speed) | tune-up |
-| **TBC, May 13–17** | **1500m tune-up race** (training race, ~2 weeks before the main race) | tune-up |
+| **TBC, Apr 28 – May 2** | **800m tune-up race** (training race — competition rhythm, speed) | tune-up (optional) |
+| **08.05** | **Bavarian Steel Games** (CF competition) | — (fit, no taper beyond 2 easy days) |
+| **TBC, May 15–19** | **1500m tune-up race** (training race, ≥ 7 days after the CF comp, ≥ 10 days before the main race) | tune-up (more important than the 800m) |
 | **29./30.05** | **Bayerische Masters-Meisterschaften, 1500m (Plattling)** | **A** |
 | 10./11.07 | 24h team road-bike race (5 riders, ~17 km lap) | — (survive) |
 
@@ -101,7 +102,7 @@ Tune-up meets 2027 not published yet — search ladv.de (Bavaria/Swabia, May 202
 | **1 Base + strength** | Jan 1 – Feb 14 | 45–55 km/week: 1 threshold, 1 long run 18–22 km, easy runs; **2× strides + 1× short hill sprints (8–10 × 10 s)** — speed and gradual achilles loading from January | 3×/week: heavy squats (rebuild to triples), bench 2× (heavy + volume), press/HSPU, power clean/snatch (technique + power), 1 metcon | optional 1× Z2 |
 | **2 CF Open + 10 km** | Feb 15 – Mar 21 | 40–50 km: **1× 10 km-pace session** (5 × 1 km @ 3:55, 3 × 2 km @ 4:00, 2 × 3 km), 1 threshold or long run ≤ 20 km, hills/strides continue; **taper from Mar 15** | Open workout 1×/week (Thu/Fri) replaces the metcon; strength heavy but low volume (3 × 3 squat/bench, cleans) | — |
 | **3 HM + 1500m start** | Mar 22 – Apr 18 | 45–55 km: threshold + long run up to 22–24 km with HM-pace blocks (e.g. 3 × 4 km @ 4:15); **new: 1× short reps 8–10 × 200m @ ~36–38 s, full recovery, flats only**; taper from Apr 12 | 2× maintenance | — |
-| **4 1500m specific** | Apr 19 – May 30 | Week 1 recovery. Then 35–45 km, **2× track**: (a) race-pace endurance — 5 × 1000m @ 3:15 → 6 × 800m @ 3:10 → 4–5 × 600m @ 3:05; (b) speed — 300/400m @ 70–72 s/400m, strides. **Spikes from late April, gradually** (strides → 200s). **800m tune-up (May 1–10)** replaces the speed session that week; **1500m tune-up (May 13–17)** with one track session that week; May 18–30 one or two key sessions, then taper | CF qualification workouts on non-track days, never within 2 days before a race; no extra metcons. Strength 2× heavy + short (3 × 3 squat, bench, cleans); no heavy legs in the last 10 days | — |
+| **4 1500m specific** | Apr 19 – May 30 | Week 1 recovery. Then 35–45 km, **2× track**: (a) race-pace endurance — 5 × 1000m @ 3:15 → 6 × 800m @ 3:10 → 4–5 × 600m @ 3:05; (b) speed — 300/400m @ 70–72 s/400m, strides. **Spikes from late April, gradually** (strides → 200s). **800m tune-up (Apr 28 – May 2)** replaces the speed session that week; **CF comp week (May 3–9):** one track session by Tue/Wed, then easy; **May 9–12** easy only, next track session when legs and calf are calm; **1500m tune-up (May 15–19)** is the race-pace session of that week; then one or two key sessions and taper | **Bavarian Steel Games May 8** = the metcon highlight of the block: no comp-specific volume beyond normal CF, no box-jump/double-under volume blocks. CF qualification workouts on non-track days, not May 6–12, never within 2 days before a race; no extra metcons. Strength 2× heavy + short (3 × 3 squat, bench, cleans); no heavy legs in the last 10 days | — |
 | **5 24h race** | Jun 1 – Jul 10 | 2–3× easy (maintenance) | 2× strength maintenance + CF for fun | **3–4×/week:** long rides building 2 → 5 h outdoors, threshold intervals (3 × 12–15 min), 1–2 race simulations (repeated hard ~25–30 min laps with breaks, ideally partly at night); FTP test early June |
 | **6 Recovery** | from Jul 12 | — | CF final (~Sept) if qualified | — |
 
