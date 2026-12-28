@@ -112,7 +112,20 @@ Tune-up meets 2027 not published yet — search ladv.de (Bavaria/Swabia, May 202
 - **Hybrid sequencing:** heavy legs ≥ 2 days before key runs and never the day before a long run; upper body any day. Olympic lifts as power variants while the knee is still normalising (no full squat cleans/snatches until squats are pain-free under load).
 - **Every session:** 10–15 min prehab/warm-up (calf/achilles, knee, hips, shoulders); calf strength work 2–3×/week (not within 48 h of key runs/races); knee isometrics as long as needed.
 - **Tests:** lab test Dec 28 (zones); mid-January squat + bench check; early March 5 km time trial/parkrun (10 km check); 800m + 1500m tune-up races in May; early June FTP on the bike.
-- Zones and paces get refined after the lab test (Dec 28).
+
+### Training Zones Running (lab test Dec 28, 2026)
+
+| Zone | HR (strap) | Pace (guide) | Use |
+|------|-----------|--------------|-----|
+| 1 Easy | < 139 | ~5:00/km and slower — HR decides | easy runs, most long runs |
+| 2 Steady | 139–150 | ~5:00–4:45 | sparingly, blocks in long runs |
+| 3 Tempo / HM | 150–160 | ~4:45–4:17 | HM-specific blocks (Phase 3) |
+| 4 Threshold | 160–167 | 4:17–4:05 | long reps (10–15 min) ~4:10–4:15, 6 min reps ~4:05–4:10 |
+| 5 Above threshold | > 167, pace decides | < 4:05 | 10 km pace, 1500m work |
+
+- Threshold confirmed at **~4:08–4:17/km**; the paces in the phases above stay as they are.
+- **Main change:** long runs stay below HR 139 unless a faster block is planned.
+- Running only — bike zones need a separate FTP test (first one in January).
 
 ---
 
@@ -177,7 +190,7 @@ Rules for the block:
 **Open items:**
 - ~~Chest-strap HR verification~~ — strap repaired (new band + firmware); valid strap HR on threshold sessions (Nov 20, Dec 10) and races (Dec 5, Dec 20) → threshold HR ~166–169.
 - ~~Fueled long-run re-test~~ — done Dec 8 on fresh legs: decoupling ~1.9% at ~4:50/km.
-- Lab test Dec 28 → replace the estimated zones (threshold ~4:05–4:10/km, HR mid-to-high 160s) with measured LT1/LT2 pace + HR.
+- ✅ Done (see Training Zones Running): Lab test Dec 28 → replace the estimated zones (threshold ~4:05–4:10/km, HR mid-to-high 160s) with measured LT1/LT2 pace + HR.
 
 ---
 
