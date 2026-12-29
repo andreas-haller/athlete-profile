@@ -99,12 +99,27 @@ Tune-up meets 2027 not published yet — search ladv.de (Bavaria/Swabia, May 202
 
 | Phase | Dates | Running | Strength / CF | Bike |
 |-------|-------|---------|---------------|------|
-| **1 Base + strength** | Jan 1 – Feb 14 | 45–55 km/week: 1 threshold, 1 long run 18–22 km, easy runs; **2× strides + 1× short hill sprints (8–10 × 10 s)** — speed and gradual achilles loading from January | 3×/week: heavy squats (rebuild to triples), bench 2× (heavy + volume), press/HSPU, power clean/snatch (technique + power), 1 metcon | optional 1× Z2 |
+| **1 Base + strength** | Jan 1 – Feb 14 | 45–55 km/week: 1 quality session (threshold / faster intervals alternating, see below), 1 long run 18–22 km, easy runs; **2× strides + 1× short hill sprints (8–10 × 10 s)** — speed and gradual achilles loading from January | 3×/week: heavy squats (rebuild to triples), bench 2× (heavy + volume), press/HSPU, power clean/snatch (technique + power), 1 metcon | optional 1× Z2 |
 | **2 CF Open + 10 km** | Feb 15 – Mar 21 | 40–50 km: **1× 10 km-pace session** (5 × 1 km @ 3:55, 3 × 2 km @ 4:00, 2 × 3 km), 1 threshold or long run ≤ 20 km, hills/strides continue; **taper from Mar 15** | Open workout 1×/week (Thu/Fri) replaces the metcon; strength heavy but low volume (3 × 3 squat/bench, cleans) | — |
 | **3 HM + 1500m start** | Mar 22 – Apr 18 | 45–55 km: threshold + long run up to 22–24 km with HM-pace blocks (e.g. 3 × 4 km @ 4:15); **new: 1× short reps 8–10 × 200m @ ~36–38 s, full recovery, flats only**; taper from Apr 12 | 2× maintenance | — |
 | **4 1500m specific** | Apr 19 – May 30 | Week 1 recovery. Then 35–45 km, **2× track**: (a) race-pace endurance — 5 × 1000m @ 3:15 → 6 × 800m @ 3:10 → 4–5 × 600m @ 3:05; (b) speed — 300/400m @ 70–72 s/400m, strides. **Spikes from late April, gradually** (strides → 200s). **800m tune-up (Apr 28 – May 2)** replaces the speed session that week; **CF comp week (May 3–9):** one track session by Tue/Wed, then easy; **May 9–12** easy only, next track session when legs and calf are calm; **1500m tune-up (May 15–19)** is the race-pace session of that week; then one or two key sessions and taper | **Bavarian Steel Games May 8** = the metcon highlight of the block: no comp-specific volume beyond normal CF, no box-jump/double-under volume blocks. CF qualification workouts on non-track days, not May 6–12, never within 2 days before a race; no extra metcons. Strength 2× heavy + short (3 × 3 squat, bench, cleans); no heavy legs in the last 10 days | — |
 | **5 24h race** | Jun 1 – Jul 10 | 2–3× easy (maintenance) | 2× strength maintenance + CF for fun | **3–4×/week:** long rides building 2 → 5 h outdoors, threshold intervals (3 × 12–15 min), 1–2 race simulations (repeated hard ~25–30 min laps with breaks, ideally partly at night); FTP test early June |
 | **6 Recovery** | from Jul 12 | — | CF final (~Sept) if qualified | — |
+
+### Quality Sessions Phase 1 (one per week)
+
+| Week of | Type | Session |
+|---------|------|---------|
+| Jan 4 | Threshold | 3 × 10 min @ 4:08–4:12, 2 min jog |
+| Jan 11 | Threshold | 6 × 6 min @ 4:05–4:10, 90 s jog |
+| Jan 18 | **Faster** | 6 × 3 min @ 3:55–3:58, 2 min jog |
+| Jan 25 | Threshold | 2 × 15 min @ 4:10–4:15, 3 min jog |
+| Feb 1 | **Faster** | 6 × 4 min @ 3:52–3:56, 2 min jog |
+| Feb 8 | Threshold or faster | 3 × 10 min @ 4:08–4:12, or 5 × 1 km @ 3:52–3:55 if everything feels good |
+
+- **Go/no-go for the faster sessions:** calf unnoticeable for 7–10 days and no next-morning reaction to strides. Otherwise repeat a threshold week.
+- One quality session per week — the faster one replaces threshold, it does not come on top.
+- Why: January 2025 had reps at 3:49–3:58 /km before the 40:19, but running volume then collapsed in February–March and the race faded from km 6. Keep the faster reps **and** the volume this time.
 
 ### Principles 2027
 - **1500m weakness = sustaining pace** → longer race-pace reps (600–1000m) before more short reps.
