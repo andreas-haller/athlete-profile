@@ -74,7 +74,7 @@ Context: chronic desk-related lower back pain. Consistently triggered by prolong
 |------|------|-------|
 | **A** | **1500m — Bayerische Masters-Meisterschaften, Plattling, May 29/30** (SB 4:47.64) | **sub-4:40** (~3:07/km), full peak |
 | **B** | **10 km — AOK Straßenlauf Augsburg, Mar 21** (2026: 41:08; 2025: 40:19; all-time PB 34:31, 2011) | **sub-40**, mini-peak |
-| **C** | Half marathon — SWA Straßenlauf Augsburg, Apr 18 (2025: 1:34:27; all-time PB 1:28:27, 2006) | **sub-1:30** expected from the 10 km form — no separate peak |
+| **C** | Half marathon — SWA Straßenlauf Augsburg, Apr 18 (2025: 1:34:27; all-time PB 1:28:27, 2006 — steady run, not all-out) | **sub-1:30** expected from the 10 km form — no separate peak |
 | — | CF Open (Feb 17 – Mar 9), Bavarian Steel Games (May 8), CF qualification Nürnberg Throwdown (May 1–31, final ~Sept), 24h team road-bike race (Jul 10/11) | fit, not peaked; 24h race: "survive" — serious bike km after the 1500m |
 | constant | Squat, bench, press/HSPU, Olympic lifts | **at least current level** (hybrid — performance + injury prevention) |
 | constant | Prehab, warm-up, accessories | **priority in every session** |
